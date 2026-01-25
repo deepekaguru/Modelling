@@ -1,12 +1,9 @@
 **Automobile Price Prediction Service**
 End-to-End Machine Learning Pipeline on Azure ML Studio
 
-<img width="1904" height="881" alt="image" src="https://github.com/user-attachments/assets/0389e759-37d0-4b21-9226-c9461ba91d3e" />
-
-
-**Project Overview**
-
 This project demonstrates a production-ready machine learning pipeline developed within Azure Machine Learning Studio. The goal is to predict vehicle market prices based on technical specifications, providing a scalable solution for inventory valuation in the automotive retail sector.
+
+<img width="1904" height="881" alt="image" src="https://github.com/user-attachments/assets/0389e759-37d0-4b21-9226-c9461ba91d3e" />
 
 **Tech Stack & Infrastructure**
 Platform: Azure Machine Learning Studio (SDK v2)
@@ -25,5 +22,5 @@ The model follows a modular "Designer" workflow to ensure reproducibility and cl
 
 5. Evaluation: Validated model accuracy using Mean Absolute Error (MAE) and R-squared metrics.
 
-**Deployment **
+**Deployment**
 The final model is deployed as a REST Endpoint in the eastus2 region. This allows external retail applications to send vehicle data via JSON and receive an instant price prediction.
