@@ -10,6 +10,7 @@ Platform: Azure Machine Learning Studio (SDK v2)
 Deployment: Managed Online Endpoint (Real-time Inference)
 
 **Pipeline Architecture**
+
 The model follows a modular "Designer" workflow to ensure reproducibility and clean data handling:
 
 1. Data Ingestion: Automobile Price Data (Raw).
@@ -23,4 +24,5 @@ The model follows a modular "Designer" workflow to ensure reproducibility and cl
 5. Evaluation: Validated model accuracy using Mean Absolute Error (MAE) and R-squared metrics.
 
 **Deployment**
+
 The final model is deployed as a REST Endpoint in the eastus2 region. This allows external retail applications to send vehicle data via JSON and receive an instant price prediction.
