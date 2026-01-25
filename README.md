@@ -5,13 +5,13 @@ This project demonstrates a production-ready machine learning pipeline developed
 
 <img width="1904" height="881" alt="image" src="https://github.com/user-attachments/assets/0389e759-37d0-4b21-9226-c9461ba91d3e" />
 
-**Tech Stack & Infrastructure**
+**Tech Stack & Infrastructure**:
 Platform: Azure Machine Learning Studio (SDK v2)
 Deployment: Managed Online Endpoint (Real-time Inference)
 
-**Pipeline Architecture**
+**Pipeline Architecture**:
 
-The model follows a modular "Designer" workflow to ensure reproducibility and clean data handling:
+The model follows a modular workflow to ensure reproducibility and clean data handling:
 
 1. Data Ingestion: Automobile Price Data (Raw).
 
@@ -23,6 +23,6 @@ The model follows a modular "Designer" workflow to ensure reproducibility and cl
 
 5. Evaluation: Validated model accuracy using Mean Absolute Error (MAE) and R-squared metrics.
 
-**Deployment**
+**Deployment**:
 
 The final model is deployed as a REST Endpoint in the eastus2 region. This allows external retail applications to send vehicle data via JSON and receive an instant price prediction.
